@@ -1,0 +1,164 @@
+<!-- ====================================== -->
+<!-- FILE: postwar_japan.html -->
+<!-- CONCEPT:
+     POST-WAR TOKYO / MEMORY / SILENCE
+-->
+<!-- ====================================== -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post-War Japanese Cinema — Cinema AI</title>
+
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='css/postwar_japan.css') }}">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+
+    <div class="background-image"></div>
+
+    <!-- ASH TEXTURE -->
+
+    <div class="ash-layer"></div>
+
+    <!-- SMOKE -->
+
+    <div class="smoke"></div>
+
+    <!-- MAIN -->
+
+    <div class="layout">
+
+        <!-- LEFT PANEL -->
+
+        <aside class="memory-panel">
+
+            <span class="era-label">
+                JAPAN · 1945–1960
+            </span>
+
+            <h1>
+                Post-War<br>
+                Japanese Cinema
+            </h1>
+
+            <div class="divider"></div>
+
+            <p class="intro">
+                A cinema shaped by defeat, reconstruction,
+                grief, generational fracture, and quiet human endurance
+                after the devastation of World War II.
+            </p>
+
+            <!-- DIRECTORS -->
+
+            <section class="info-block">
+
+                <span class="block-title">
+                    DIRECTORS
+                </span>
+
+                <ul>
+                    <li>Yasujirō Ozu</li>
+                    <li>Akira Kurosawa</li>
+                    <li>Kenji Mizoguchi</li>
+                    <li>Mikio Naruse</li>
+                    <li>Masaki Kobayashi</li>
+                </ul>
+
+            </section>
+
+            <!-- FILMS -->
+
+            <section class="info-block">
+
+                <span class="block-title">
+                    KEY FILMS
+                </span>
+
+                <ul>
+                    <li>Tokyo Story</li>
+                    <li>Ikiru</li>
+                    <li>Ugetsu</li>
+                    <li>Late Spring</li>
+                    <li>The Human Condition</li>
+                </ul>
+
+            </section>
+
+            <!-- QUOTE -->
+
+            <div class="memory-quote">
+
+                “The war remained even after the war ended.”
+
+            </div>
+
+            <!-- RETURN -->
+
+            <a href="/" class="return-link">
+                RETURN TO ARCHIVE
+            </a>
+
+        </aside>
+
+        <!-- RIGHT -->
+
+        <main class="conversation-space">
+
+            <!-- HEADER -->
+
+            <header class="conversation-header">
+
+                <div class="header-left">
+
+                    <span>
+                        HUMANIST CINEMA ARCHIVE
+                    </span>
+
+                    <h2>
+                        Memory Interface
+                    </h2>
+
+                </div>
+
+                <div class="header-right">
+                    TOKYO · RECOVERY PERIOD
+                </div>
+
+            </header>
+
+            <!-- CHAT -->
+
+            <section class="chat-feed">
+
+               
+
+            </section>
+
+            <!-- INPUT -->
+
+            <footer class="input-zone">
+
+                <input
+                    type="text"
+                    placeholder="Discuss cinema..."
+                >
+
+                <button onclick="sendMessage('postwar_japan')">
+                SEND
+                </button>
+
+            </footer>
+
+        </main>
+
+    </div>
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

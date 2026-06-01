@@ -1,0 +1,171 @@
+<!-- ====================================== -->
+<!-- FILE: japanese_new_wave.html -->
+<!-- CONCEPT:
+     TOKYO UNDERGROUND MANIFESTO / 1968
+-->
+<!-- ====================================== -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Japanese New Wave — Cinema AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/japanese_new_wave.css') }}">
+</head>
+
+<body>
+
+    <!-- BACKGROUND IMAGE -->
+
+    <div class="background-image"></div>
+
+    <!-- TEXTURE -->
+
+    <div class="xerox"></div>
+
+    <!-- RED SYMBOL -->
+
+    <div class="red-circle"></div>
+
+    <!-- JAPANESE VERTICAL -->
+
+    <div class="vertical-japanese">
+        日本ヌーベルバーグ
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="layout">
+
+        <!-- LEFT -->
+
+        <aside class="manifesto-panel">
+
+            <span class="archive-label">
+                TOKYO / 1960–1975 / UNDERGROUND CINEMA
+            </span>
+
+            <h1>
+                Japanese<br>
+                New Wave
+            </h1>
+
+            <div class="red-bar"></div>
+
+            <p class="intro-text">
+                A cinema rejecting post-war humanism through political rage,
+                fractured identity, sexual rebellion, alienation,
+                radical modernity, and social collapse.
+            </p>
+
+            <!-- DIRECTORS -->
+
+            <section class="data-block">
+
+                <span class="block-label">
+                    DIRECTORS
+                </span>
+
+                <ul>
+                    <li>Nagisa Ōshima</li>
+                    <li>Shōhei Imamura</li>
+                    <li>Masahiro Shinoda</li>
+                    <li>Yoshishige Yoshida</li>
+                    <li>Seijun Suzuki</li>
+                </ul>
+
+            </section>
+
+            <!-- FILMS -->
+
+            <section class="data-block">
+
+                <span class="block-label">
+                    FILMS
+                </span>
+
+                <ul>
+                    <li>Funeral Parade of Roses</li>
+                    <li>Death by Hanging</li>
+                    <li>Pale Flower</li>
+                    <li>Branded to Kill</li>
+                    <li>Eros + Massacre</li>
+                </ul>
+
+            </section>
+
+            <!-- QUOTE -->
+
+            <div class="quote-box">
+
+                “Cinema must become confrontation.”
+
+            </div>
+
+            <!-- RETURN -->
+
+            <a href="/" class="return-link">
+                RETURN TO ARCHIVE
+            </a>
+
+        </aside>
+
+        <!-- RIGHT -->
+
+        <main class="conversation-space">
+
+            <!-- TOP -->
+
+            <header class="conversation-header">
+
+                <div class="system-title">
+
+                    <span>
+                        RADICAL CINEMA SYSTEM
+                    </span>
+
+                    <h2>
+                        TOKYO INTERFACE
+                    </h2>
+
+                </div>
+
+                <div class="status">
+                    unstable image / unstable society
+                </div>
+
+            </header>
+
+            <!-- CHAT -->
+
+            <section class="chat-area">
+
+                
+
+            </section>
+
+            <!-- INPUT -->
+
+            <footer class="input-section">
+
+                <input
+                    type="text"
+                    placeholder="Enter discussion..."
+                >
+
+                <button onclick="sendMessage('japanese_new_wave')">
+            SEND
+                    </button>
+
+            </footer>
+
+        </main>
+
+    </div>
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema AI</title>
+
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="noise"></div>
+    <div class="vignette"></div>
+
+    <header class="hero">
+        <span class="archive-label">DIGITAL CINEMA ARCHIVE</span>
+
+        <h1>CINEMA AI</h1>
+
+        <p>
+            Film movements reconstructed through specialized artificial intelligence.
+        </p>
+    </header>
+
+    <main class="movement-container">
+
+        <a href="/italian_neorealism" class="movement-card neorealism">
+            <img src="{{ url_for('static', filename='assets/italian_neorealism.jpg') }}">
+            <div class="gradient"></div>
+
+            <div class="movement-info">
+                <span>ITALY · 1943–1952</span>
+                <h2>Italian Neorealism</h2>
+                <p>
+                    Poverty, ruins, survival, and ordinary humanity after fascism and war.
+                </p>
+            </div>
+        </a>
+
+        <a href="/french_new_wave" class="movement-card nouvelle">
+            <img src="{{ url_for('static', filename='assets/french_new_wave.jpg') }}">
+            <div class="gradient"></div>
+
+            <div class="movement-info">
+                <span>FRANCE · 1958–1968</span>
+                <h2>French New Wave</h2>
+                <p>
+                    Young critics reinvent cinema through fragmentation and rebellion.
+                </p>
+            </div>
+        </a>
+
+        <a href="/postwar_japan" class="movement-card japan">
+            <img src="{{ url_for('static', filename='assets/postwar_japan.jpg') }}">
+            <div class="gradient"></div>
+
+            <div class="movement-info">
+                <span>JAPAN · 1945–1960</span>
+                <h2>Post-War Japanese Cinema</h2>
+                <p>
+                    Humanist reflections on silence, trauma, family, and reconstruction.
+                </p>
+            </div>
+        </a>
+
+        <a href="/japanese_new_wave" class="movement-card jnewwave">
+            <img src="{{ url_for('static', filename='assets/japanese_new_wave.jpg') }}">
+            <div class="gradient"></div>
+
+            <div class="movement-info">
+                <span>JAPAN · 1960–1975</span>
+                <h2>Japanese New Wave</h2>
+                <p>
+                    Radical cinema exploding with political rage, eroticism, and instability.
+                </p>
+            </div>
+        </a>
+
+    </main>
+
+</body>
+</html>

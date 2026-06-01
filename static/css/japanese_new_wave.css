@@ -1,0 +1,453 @@
+/* ====================================== */
+/* FILE: japanese_new_wave.css */
+/* ====================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Serif+JP:wght@300;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e8dfcf;
+
+    color: #111;
+
+    overflow: hidden;
+
+    font-family: 'IBM Plex Mono', monospace;
+
+    position: relative;
+}
+
+/* ====================================== */
+/* BACKGROUND IMAGE */
+/* ====================================== */
+
+.background-image {
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            rgba(240,230,215,0.92),
+            rgba(220,210,195,0.92)
+        ),
+        url("assets/japanese_new_wave.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    filter:
+        grayscale(100%)
+        contrast(1.2);
+
+    opacity: 0.45;
+
+    z-index: -5;
+}
+
+/* ====================================== */
+/* XEROX TEXTURE */
+/* ====================================== */
+
+.xerox {
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        radial-gradient(rgba(0,0,0,0.08) 0.7px, transparent 0.7px);
+
+    background-size: 4px 4px;
+
+    opacity: 0.35;
+
+    pointer-events: none;
+}
+
+/* ====================================== */
+/* RED CIRCLE */
+/* ====================================== */
+
+.red-circle {
+    position: fixed;
+
+    width: 420px;
+    height: 420px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(160,0,0,0.12);
+
+    top: -100px;
+    right: -120px;
+
+    filter: blur(2px);
+}
+
+/* ====================================== */
+/* JAPANESE TEXT */
+/* ====================================== */
+
+.vertical-japanese {
+    position: fixed;
+
+    top: 40px;
+    right: 25px;
+
+    writing-mode: vertical-rl;
+
+    font-family: 'Noto Serif JP', serif;
+
+    font-size: 1.1rem;
+
+    letter-spacing: 7px;
+
+    color: rgba(0,0,0,0.22);
+
+    z-index: 20;
+}
+
+/* ====================================== */
+/* MAIN */
+/* ====================================== */
+
+.layout {
+    display: flex;
+
+    height: 100vh;
+}
+
+/* ====================================== */
+/* LEFT PANEL */
+/* ====================================== */
+
+.manifesto-panel {
+    width: 450px;
+
+    background:
+        rgba(240,233,220,0.88);
+
+    border-right:
+        2px solid rgba(0,0,0,0.08);
+
+    padding: 60px 45px;
+
+    overflow-y: auto;
+
+    position: relative;
+}
+
+/* ====================================== */
+/* HEADER */
+/* ====================================== */
+
+.archive-label {
+    font-size: 0.72rem;
+
+    letter-spacing: 5px;
+
+    color: #6a5f54;
+}
+
+.manifesto-panel h1 {
+    font-size: 5rem;
+
+    line-height: 0.88;
+
+    margin-top: 18px;
+
+    text-transform: uppercase;
+
+    font-weight: 500;
+}
+
+/* ====================================== */
+/* RED BAR */
+/* ====================================== */
+
+.red-bar {
+    width: 140px;
+    height: 12px;
+
+    background:
+        #9d0000;
+
+    margin: 35px 0;
+}
+
+/* ====================================== */
+/* INTRO */
+/* ====================================== */
+
+.intro-text {
+    line-height: 2;
+
+    font-size: 0.95rem;
+
+    color: #242424;
+}
+
+/* ====================================== */
+/* BLOCKS */
+/* ====================================== */
+
+.data-block {
+    margin-top: 55px;
+}
+
+.block-label {
+    display: block;
+
+    margin-bottom: 18px;
+
+    font-size: 0.7rem;
+
+    letter-spacing: 5px;
+
+    color: #756758;
+}
+
+.data-block ul {
+    list-style: none;
+}
+
+.data-block li {
+    margin-bottom: 16px;
+
+    font-size: 1rem;
+
+    transition: 0.25s ease;
+}
+
+.data-block li:hover {
+    transform: translateX(6px);
+
+    color: #8f0000;
+}
+
+/* ====================================== */
+/* QUOTE */
+/* ====================================== */
+
+.quote-box {
+    margin-top: 70px;
+
+    padding: 22px;
+
+    border:
+        2px solid rgba(0,0,0,0.1);
+
+    background:
+        rgba(255,255,255,0.35);
+
+    font-size: 1rem;
+
+    line-height: 1.9;
+
+    max-width: 280px;
+}
+
+/* ====================================== */
+/* RETURN */
+/* ====================================== */
+
+.return-link {
+    display: inline-block;
+
+    margin-top: 50px;
+
+    text-decoration: none;
+
+    color: #8a0000;
+
+    border-bottom:
+        1px solid rgba(138,0,0,0.3);
+
+    padding-bottom: 5px;
+}
+
+/* ====================================== */
+/* RIGHT */
+/* ====================================== */
+
+.conversation-space {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+}
+
+/* ====================================== */
+/* HEADER */
+/* ====================================== */
+
+.conversation-header {
+    height: 110px;
+
+    border-bottom:
+        1px solid rgba(0,0,0,0.08);
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 50px;
+}
+
+.system-title span {
+    font-size: 0.65rem;
+
+    letter-spacing: 5px;
+
+    color: #76695c;
+}
+
+.system-title h2 {
+    margin-top: 10px;
+
+    font-size: 2.5rem;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+}
+
+.status {
+    color: #8a0000;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+}
+
+/* ====================================== */
+/* CHAT */
+/* ====================================== */
+
+.chat-area {
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding: 50px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 35px;
+}
+
+/* ====================================== */
+/* MESSAGE */
+/* ====================================== */
+
+.message {
+    max-width: 760px;
+
+    line-height: 2.1;
+
+    font-size: 0.95rem;
+
+    position: relative;
+}
+
+/* ====================================== */
+/* AI MESSAGE */
+/* ====================================== */
+
+.ai-message {
+    padding-left: 30px;
+
+    border-left:
+        8px solid #8f0000;
+
+    color: #111;
+}
+
+/* ====================================== */
+/* USER */
+/* ====================================== */
+
+.user-message {
+    align-self: flex-end;
+
+    background:
+        rgba(0,0,0,0.05);
+
+    padding: 18px 24px;
+
+    border:
+        1px solid rgba(0,0,0,0.08);
+
+    max-width: 420px;
+}
+
+/* ====================================== */
+/* INPUT */
+/* ====================================== */
+
+.input-section {
+    height: 110px;
+
+    border-top:
+        1px solid rgba(0,0,0,0.08);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 0 40px;
+}
+
+.input-section input {
+    flex: 1;
+
+    height: 58px;
+
+    background:
+        rgba(255,255,255,0.45);
+
+    border:
+        1px solid rgba(0,0,0,0.08);
+
+    padding: 0 20px;
+
+    font-size: 0.95rem;
+
+    outline: none;
+
+    color: #111;
+}
+
+.input-section button {
+    width: 150px;
+    height: 58px;
+
+    border: none;
+
+    background:
+        #8f0000;
+
+    color: #f4ece0;
+
+    letter-spacing: 3px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.input-section button:hover {
+    background: #680000;
+}

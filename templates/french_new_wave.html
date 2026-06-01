@@ -1,0 +1,163 @@
+<!-- ====================================== -->
+<!-- FILE: french_new_wave.html -->
+<!-- ====================================== -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>French New Wave — Cinema AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/french_new_wave.css') }}">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+
+    <div class="background-image"></div>
+    <div class="film-grain"></div>
+    <div class="projector-glow"></div>
+
+    <!-- MAIN -->
+
+    <div class="layout">
+
+        <!-- LEFT PANEL -->
+
+        <aside class="cine-panel">
+
+            <div class="panel-top">
+
+                <span class="era-label">
+                    PARIS · 1958–1968
+                </span>
+
+                <h1>
+                    French<br>
+                    New Wave
+                </h1>
+
+                <div class="divider"></div>
+
+                <p class="intro-text">
+                    A cinema movement born from criticism,
+                    jazz culture, literary experimentation,
+                    youth rebellion, and obsessive love for film itself.
+                </p>
+
+            </div>
+
+            <!-- FILM STILL -->
+
+            <div class="film-card">
+
+                
+
+                
+
+            </div>
+
+            <!-- DIRECTORS -->
+
+            <div class="info-block">
+
+                <span class="block-title">
+                    DIRECTORS
+                </span>
+
+                <ul>
+                    <li>Jean-Luc Godard</li>
+                    <li>François Truffaut</li>
+                    <li>Agnès Varda</li>
+                    <li>Jacques Rivette</li>
+                    <li>Claude Chabrol</li>
+                </ul>
+
+            </div>
+
+            <!-- FILMS -->
+
+            <div class="info-block">
+
+                <span class="block-title">
+                    ESSENTIAL FILMS
+                </span>
+
+                <ul>
+                    <li>Breathless</li>
+                    <li>The 400 Blows</li>
+                    <li>Cléo from 5 to 7</li>
+                    <li>Jules and Jim</li>
+                    <li>Pierrot le Fou</li>
+                </ul>
+
+            </div>
+
+            <!-- RETURN -->
+
+            <a href="/" class="return-link">
+                RETURN TO ARCHIVE
+            </a>
+
+        </aside>
+
+        <!-- RIGHT PANEL -->
+
+        <main class="conversation-space">
+
+            <!-- HEADER -->
+
+            <header class="conversation-header">
+
+                <div class="header-left">
+
+                    <span>
+                        NOUVELLE VAGUE INTERFACE
+                    </span>
+
+                    <h2>
+                        Paris Conversation
+                    </h2>
+
+                </div>
+
+                <div class="header-right">
+                    late-night cinephile discussion
+                </div>
+
+            </header>
+
+            <!-- CHAT -->
+
+            <section class="chat-area">
+
+             
+
+            </section>
+
+            <!-- INPUT -->
+
+            <footer class="input-area">
+
+                <input
+                    type="text"
+                    placeholder="Discuss cinema..."
+                >
+
+                <button onclick="sendMessage('french_new_wave')">
+    SEND
+</button>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+
+</body>
+</html>

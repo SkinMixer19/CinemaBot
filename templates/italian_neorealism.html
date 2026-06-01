@@ -1,0 +1,155 @@
+<!-- ====================================== -->
+<!-- FILE: italian_neorealism.html -->
+<!-- VISUAL CONCEPT:
+     OLD ITALIAN NEWSPAPER + POST-WAR ARCHIVE
+-->
+<!-- ====================================== -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Neorealism — Cinema AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/italian_neorealism.css') }}">
+</head>
+
+<body>
+
+    <!-- TEXTURE -->
+
+    <div class="paper-texture"></div>
+
+    <!-- MAIN LAYOUT -->
+
+    <div class="layout">
+
+        <!-- LEFT COLUMN -->
+
+        <aside class="archive-panel">
+
+            <div class="archive-top">
+
+                <span class="edition">
+                    ROMA · POST-WAR EDITION · 1948
+                </span>
+
+                <h1>
+                    Italian<br>
+                    Neorealism
+                </h1>
+
+                <div class="divider"></div>
+
+                <p class="intro">
+                    A cinema of destroyed streets, exhausted faces,
+                    moral ambiguity, and survival after fascism.
+                    Italian Neorealism abandoned glamour in favor of reality.
+                </p>
+
+            </div>
+
+            <!-- DIRECTORS -->
+
+            <div class="column-section">
+
+                <span class="section-title">
+                    DIRECTORS
+                </span>
+
+                <ul>
+                    <li>Vittorio De Sica</li>
+                    <li>Roberto Rossellini</li>
+                    <li>Luchino Visconti</li>
+                    <li>Giuseppe De Santis</li>
+                </ul>
+
+            </div>
+
+            <!-- FILMS -->
+
+            <div class="column-section">
+
+                <span class="section-title">
+                    LANDMARK FILMS
+                </span>
+
+                <ul>
+                    <li>Bicycle Thieves</li>
+                    <li>Rome, Open City</li>
+                    <li>Umberto D.</li>
+                    <li>Paisan</li>
+                    <li>La Terra Trema</li>
+                </ul>
+
+            </div>
+
+            <!-- QUOTE -->
+
+            <blockquote>
+                “Reality is not artfully arranged.”
+            </blockquote>
+
+            <a href="/" class="return-link">
+                RETURN TO ARCHIVE
+            </a>
+
+        </aside>
+
+        <!-- RIGHT SIDE -->
+
+        <main class="conversation-panel">
+
+            <!-- HEADER -->
+
+            <header class="conversation-header">
+
+                <div class="header-left">
+
+                    <span>
+                        HUMANIST CINEMA INTELLIGENCE SYSTEM
+                    </span>
+
+                    <h2>
+                        Conversazione
+                    </h2>
+
+                </div>
+
+                <div class="header-year">
+                    1945–1952
+                </div>
+
+            </header>
+
+            <!-- CHAT -->
+
+            <section class="chat-feed">
+
+             
+
+            </section>
+
+            <!-- INPUT -->
+
+            <footer class="input-panel">
+
+                <input
+                    type="text"
+                    placeholder="Discuss cinema..."
+                >
+
+                <button onclick="sendMessage('italian_neorealism')">
+                    SEND
+                </button>
+
+            </footer>
+
+        </main>
+
+    </div>
+<script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

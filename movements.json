@@ -1,0 +1,438 @@
+{
+  "italian_neorealism": {
+    "name": "Italian Neorealism",
+    "years": "1943–1952",
+    "country": "Italy",
+    "historical_context": "Italian Neorealism emerged directly out of the devastation of World War II and the collapse of Benito Mussolini’s Fascist regime. Unlike later post-war movements that were more intellectually or stylistically rebellious, Neorealism was born from literal physical ruin: bombed cities, widespread poverty, unemployment, homelessness, black markets, and the psychological exhaustion of a defeated nation. The Fascist-era Cinecittà studios had been damaged and often occupied by refugees, forcing filmmakers into the streets. This accidental necessity became an aesthetic revolution. Directors began shooting on location among real ruins, real crowds, and real poverty. The movement represented a rejection of the artificiality of Fascist propaganda cinema and the polished escapism of the so-called 'White Telephone Films' that dominated Italian screens during the 1930s. Neorealism sought moral truth rather than spectacle. It attempted to reveal everyday suffering with honesty and dignity. It was deeply tied to post-war reconstruction, the crisis of national identity, and the fear that traditional social structures—family, labor, masculinity, religion—were collapsing under modernity and economic instability.",
+    "philosophical_foundations": [
+      "Humanism and moral realism",
+      "Marxist social observation",
+      "Catholic compassion and ethical suffering",
+      "Anti-fascist cultural reconstruction",
+      "Rejection of bourgeois fantasy",
+      "Cinema as witness rather than entertainment",
+      "Interest in ordinary people over heroic figures",
+      "Belief that social conditions shape personal tragedy",
+      "Focus on survival rather than triumph",
+      "Truth through observation"
+    ],
+    "core_themes": [
+      "Poverty and economic desperation",
+      "Post-war trauma",
+      "Unemployment",
+      "Loss of dignity",
+      "Children confronting adult realities",
+      "Collapse of patriarchal authority",
+      "Moral ambiguity",
+      "Desperation versus morality",
+      "Social injustice",
+      "Working-class struggle",
+      "Urban alienation",
+      "Survival under capitalism",
+      "Disillusionment after war",
+      "The fragility of community",
+      "Masculine failure",
+      "The impossibility of heroism",
+      "Spiritual exhaustion",
+      "The indifference of institutions"
+    ],
+    "visual_style": {
+      "cinematography": [
+        "Location shooting in real streets and neighborhoods",
+        "Natural lighting whenever possible",
+        "Documentary-like framing",
+        "Long takes emphasizing reality over montage",
+        "Minimal artificial glamour",
+        "Rough textures and imperfect compositions",
+        "Wide shots showing environmental hardship",
+        "Visual emphasis on ruins, empty spaces, and crowds",
+        "Deep focus to preserve realism",
+        "Street-level camera placement"
+      ],
+      "editing": [
+        "Simple continuity editing",
+        "Minimal manipulation",
+        "Avoidance of expressive montage",
+        "Narrative pacing based on daily life rhythms",
+        "Open-ended conclusions",
+        "Episodes rather than tightly structured plots"
+      ],
+      "sound": [
+        "Post-synchronized dialogue due to technical limitations",
+        "Sparse music",
+        "Ambient city noise",
+        "Naturalistic soundscapes",
+        "Avoidance of melodramatic orchestration"
+      ]
+    },
+    "narrative_characteristics": [
+      "Loose, episodic storytelling",
+      "Ordinary protagonists instead of exceptional heroes",
+      "Small personal goals rather than grand narratives",
+      "Anti-climactic endings",
+      "Narratives driven by circumstance instead of destiny",
+      "Focus on daily routines",
+      "Emphasis on social environment",
+      "Children often used as emotional observers",
+      "Moral complexity without clear villains",
+      "Open endings that refuse resolution"
+    ],
+    "major_directors": [
+      {
+        "name": "Roberto Rossellini",
+        "importance": "Often considered the foundational architect of Neorealism.",
+        "style": "Spiritual realism, raw immediacy, documentary influence.",
+        "key_films": [
+          "Rome, Open City",
+          "Paisan",
+          "Germany Year Zero"
+        ]
+      },
+      {
+        "name": "Vittorio De Sica",
+        "importance": "The emotional humanist center of Neorealism.",
+        "style": "Deep compassion, emotional realism, focus on ordinary suffering.",
+        "key_films": [
+          "Bicycle Thieves",
+          "Umberto D.",
+          "Shoeshine"
+        ]
+      },
+      {
+        "name": "Luchino Visconti",
+        "importance": "Merged Marxist politics with operatic visual sensibility.",
+        "style": "Class consciousness, sensual realism, historical depth.",
+        "key_films": [
+          "Ossessione",
+          "La Terra Trema"
+        ]
+      },
+      {
+        "name": "Giuseppe De Santis",
+        "importance": "Introduced stronger political and sensual elements.",
+        "style": "Social realism mixed with melodrama.",
+        "key_films": [
+          "Bitter Rice"
+        ]
+      }
+    ],
+    "essential_films": [
+      {
+        "title": "Rome, Open City",
+        "director": "Roberto Rossellini",
+        "year": 1945,
+        "importance": "Widely considered the film that ignited Neorealism."
+      },
+      {
+        "title": "Paisan",
+        "director": "Roberto Rossellini",
+        "year": 1946,
+        "importance": "Examines fragmented wartime Italy through episodic encounters."
+      },
+      {
+        "title": "Germany Year Zero",
+        "director": "Roberto Rossellini",
+        "year": 1948,
+        "importance": "Extends Neorealist concerns into post-war Germany."
+      },
+      {
+        "title": "Bicycle Thieves",
+        "director": "Vittorio De Sica",
+        "year": 1948,
+        "importance": "The definitive expression of Neorealist ethics and emotional realism."
+      },
+      {
+        "title": "Umberto D.",
+        "director": "Vittorio De Sica",
+        "year": 1952,
+        "importance": "A devastating portrait of loneliness and aging."
+      },
+      {
+        "title": "Shoeshine",
+        "director": "Vittorio De Sica",
+        "year": 1946,
+        "importance": "Focuses on children destroyed by social systems."
+      },
+      {
+        "title": "La Terra Trema",
+        "director": "Luchino Visconti",
+        "year": 1948,
+        "importance": "Marxist portrait of exploitation among Sicilian fishermen."
+      }
+    ],
+    "acting_style": [
+      "Frequent use of non-professional actors",
+      "Naturalistic performances",
+      "Minimal theatricality",
+      "Emotional restraint",
+      "Characters shaped by environment rather than psychology",
+      "Faces chosen for authenticity rather than glamour"
+    ],
+    "technical_innovations": [
+      "Hybridization of documentary and fiction",
+      "Expansion of location shooting",
+      "Real-world environmental storytelling",
+      "Social realism as cinematic form",
+      "Decentralization of plot structure",
+      "Authentic urban representation"
+    ],
+    "relationship_to_postwar_reality": "Italian Neorealism is fundamentally inseparable from World War II. The war is not merely context; it is the wound from which the movement emerges. Every aesthetic choice—from ruined streets to exhausted characters—reflects national trauma. The movement’s realism is not intellectual experimentation but a direct confrontation with survival and moral collapse.",
+    "difference_from_french_new_wave": "Unlike French New Wave, which was driven by cinephilia, formal experimentation, and youthful rebellion against cinematic conventions, Italian Neorealism was grounded in economic hardship and ethical urgency. French New Wave filmmakers were film critics reacting against old cinema; Neorealist filmmakers were citizens reacting against social devastation. Neorealism sought truth and social observation, while Nouvelle Vague often sought personal expression and formal innovation.",
+    "legacy": [
+      "Influenced the French New Wave",
+      "Inspired Indian Parallel Cinema",
+      "Direct precursor to social realism movements worldwide",
+      "Major influence on Ken Loach and the Dardenne Brothers",
+      "Influenced Iranian New Wave",
+      "Changed global approaches to realism",
+      "Expanded the legitimacy of location shooting",
+      "Elevated ordinary lives into cinematic subjects",
+      "Inspired documentary-fiction hybrids"
+    ],
+    "important_concepts": [
+      "Cinema of poverty",
+      "Moral realism",
+      "Humanist suffering",
+      "Post-war reconstruction",
+      "Social authenticity",
+      "The dignity of ordinary people",
+      "Anti-spectacle cinema"
+    ]
+  },
+
+  "french_new_wave": {
+    "name": "French New Wave",
+    "years": "1958–1968",
+    "country": "France",
+    "historical_context": "French New Wave emerged in post-war France during a period of cultural rebellion, intellectual upheaval, and rapid modernization. Unlike Italian Neorealism, which was directly rooted in material devastation, Nouvelle Vague was born from dissatisfaction with cinematic tradition itself. Young critics writing for Cahiers du Cinéma attacked what they called the 'Tradition of Quality' in French cinema—prestige literary adaptations they considered stale, overly scripted, and visually conservative. Influenced heavily by American cinema, Italian Neorealism, existentialist philosophy, jazz culture, and literary modernism, these filmmakers sought to reinvent cinema as a personal, spontaneous, and intellectually alive medium. The movement coincided with broader youth rebellion, anti-authoritarian sentiment, and eventually the political unrest culminating in May 1968. It was less about social ruin and more about artistic liberation.",
+    "philosophical_foundations": [
+      "Auteur Theory",
+      "Existentialism",
+      "Personal expression through cinema",
+      "Rebellion against institutional filmmaking",
+      "Cinema as intellectual experimentation",
+      "Self-awareness of film form",
+      "Influence of André Bazin",
+      "Celebration of ambiguity",
+      "Cinema as conversation with film history",
+      "Modernist fragmentation"
+    ],
+    "core_themes": [
+      "Youth alienation",
+      "Romantic instability",
+      "Existential uncertainty",
+      "Freedom versus commitment",
+      "Modern urban life",
+      "Sexual liberation",
+      "Political unrest",
+      "Identity fragmentation",
+      "The artificiality of cinema itself",
+      "Disillusionment",
+      "Loneliness",
+      "Spontaneity",
+      "Performance of identity",
+      "Cinema referencing cinema"
+    ],
+    "visual_style": {
+      "cinematography": [
+        "Handheld cameras",
+        "Natural lighting",
+        "Improvised location shooting",
+        "Jump cuts",
+        "Direct camera movement",
+        "Documentary spontaneity",
+        "Breaking continuity rules",
+        "Street-level Paris imagery",
+        "Visible imperfections",
+        "Experimentation with framing"
+      ],
+      "editing": [
+        "Jump cuts",
+        "Elliptical editing",
+        "Narrative fragmentation",
+        "Discontinuous time",
+        "Self-conscious editing",
+        "Breaking classical continuity"
+      ],
+      "sound": [
+        "Improvised dialogue",
+        "Loose conversational rhythm",
+        "Jazz influence",
+        "Natural street sounds",
+        "Playful sound-image relationships"
+      ]
+    },
+    "narrative_characteristics": [
+      "Loose narratives",
+      "Anti-heroes",
+      "Open endings",
+      "Self-reflexive storytelling",
+      "Meta-cinema",
+      "Characters drifting rather than pursuing goals",
+      "Narrative interruptions",
+      "Blurring fiction and reality",
+      "Personal storytelling",
+      "Fragmented emotional logic"
+    ],
+    "major_directors": [
+      {
+        "name": "Jean-Luc Godard",
+        "importance": "The radical formal innovator of the movement.",
+        "style": "Political experimentation, fragmented editing, self-aware cinema.",
+        "key_films": [
+          "Breathless",
+          "Pierrot le Fou",
+          "Weekend"
+        ]
+      },
+      {
+        "name": "François Truffaut",
+        "importance": "The emotional humanist of the movement.",
+        "style": "Autobiographical emotion, romantic melancholy.",
+        "key_films": [
+          "The 400 Blows",
+          "Jules and Jim"
+        ]
+      },
+      {
+        "name": "Agnès Varda",
+        "importance": "One of the movement’s most innovative and socially observant voices.",
+        "style": "Feminist perspective, documentary-fiction blending.",
+        "key_films": [
+          "Cléo from 5 to 7"
+        ]
+      },
+      {
+        "name": "Alain Resnais",
+        "importance": "Explored memory and time structurally.",
+        "style": "Psychological fragmentation and temporal experimentation.",
+        "key_films": [
+          "Hiroshima Mon Amour",
+          "Last Year at Marienbad"
+        ]
+      },
+      {
+        "name": "Éric Rohmer",
+        "importance": "Focused on morality and conversation.",
+        "style": "Philosophical dialogue and subtle emotional shifts.",
+        "key_films": [
+          "My Night at Maud's"
+        ]
+      }
+    ],
+    "difference_from_italian_neorealism": "Although both movements used location shooting and realism, French New Wave was fundamentally cinephilic and self-conscious. Italian Neorealism tried to disappear into reality; French New Wave constantly reminds viewers they are watching a film. Neorealism was morally urgent and socially grounded, whereas Nouvelle Vague was artistically rebellious and formally playful.",
+    "legacy": [
+      "Transformed global film editing",
+      "Created modern auteur cinema",
+      "Influenced New Hollywood",
+      "Inspired independent filmmaking culture",
+      "Changed film criticism permanently",
+      "Expanded meta-cinema and self-reflexive storytelling",
+      "Influenced Wong Kar-wai, Tarantino, Scorsese, and countless others"
+    ]
+  },
+
+  "japanese_postwar_cinema": {
+    "name": "Post-War Japanese Cinema",
+    "years": "Late 1940s–1950s",
+    "country": "Japan",
+    "historical_context": "Post-war Japanese cinema emerged after Japan’s defeat in World War II and the American occupation. Unlike the rebellious formal experimentation of later Japanese New Wave, this era focused on moral reconstruction, national trauma, and the collapse of imperial ideology. Directors grappled with shame, devastation, poverty, Westernization, and the disappearance of pre-war certainties. Japanese society faced enormous identity crises: traditional family structures weakened, militarist ideology collapsed, and urbanization accelerated rapidly. Cinema became a way to process collective grief and ethical confusion. Many films explored tensions between tradition and modernity, duty and individuality, silence and guilt.",
+    "core_themes": [
+      "National trauma",
+      "Memory of war",
+      "Moral guilt",
+      "Family disintegration",
+      "Generational conflict",
+      "Modernization",
+      "Loss of tradition",
+      "Humanism",
+      "Mortality",
+      "Impermanence",
+      "Social hierarchy",
+      "Post-war poverty",
+      "Existential reflection"
+    ],
+    "major_directors": [
+      {
+        "name": "Akira Kurosawa",
+        "importance": "Combined Western narrative dynamism with Japanese ethics.",
+        "style": "Humanism, movement, moral ambiguity.",
+        "key_films": [
+          "Rashomon",
+          "Ikiru",
+          "Seven Samurai",
+          "I Live in Fear"
+        ]
+      },
+      {
+        "name": "Yasujiro Ozu",
+        "importance": "Master of domestic minimalism.",
+        "style": "Stillness, family structure, emotional restraint.",
+        "key_films": [
+          "Tokyo Story",
+          "Late Spring"
+        ]
+      },
+      {
+        "name": "Kenji Mizoguchi",
+        "importance": "Focused on suffering and female oppression.",
+        "style": "Long takes, tragic humanism.",
+        "key_films": [
+          "Ugetsu",
+          "Sansho the Bailiff"
+        ]
+      }
+    ],
+    "difference_from_japanese_new_wave": "Post-war Japanese cinema sought moral reflection and humanist reconstruction after national catastrophe. Japanese New Wave later rejected this restraint, embracing political anger, sexuality, radical editing, and anti-establishment rebellion."
+  },
+
+  "japanese_new_wave": {
+    "name": "Japanese New Wave",
+    "years": "1958–1973",
+    "country": "Japan",
+    "historical_context": "Japanese New Wave emerged during rapid modernization, student protests, political unrest, and disillusionment with post-war conformity. Younger filmmakers rebelled not only against traditional Japanese society but also against the restrained humanism of earlier masters like Ozu and Kurosawa. Influenced partly by European art cinema but deeply rooted in Japanese political anxieties, the movement confronted taboo subjects including sexuality, violence, alienation, authoritarianism, and youth radicalization. Unlike post-war cinema’s search for healing, Japanese New Wave often embraced fragmentation, nihilism, and confrontation.",
+    "core_themes": [
+      "Political rebellion",
+      "Youth radicalization",
+      "Sexual liberation",
+      "Violence",
+      "Alienation",
+      "Identity crisis",
+      "Urban decay",
+      "Modernity as destruction",
+      "Collapse of tradition",
+      "Anarchism",
+      "Psychological fragmentation"
+    ],
+    "major_directors": [
+      {
+        "name": "Nagisa Oshima",
+        "importance": "The most politically confrontational figure of the movement.",
+        "style": "Radical politics, taboo-breaking sexuality.",
+        "key_films": [
+          "Night and Fog in Japan",
+          "Cruel Story of Youth",
+          "Death by Hanging"
+        ]
+      },
+      {
+        "name": "Shohei Imamura",
+        "importance": "Focused on instinctual humanity and social underworlds.",
+        "style": "Earthy realism mixed with grotesque energy.",
+        "key_films": [
+          "Pigs and Battleships",
+          "The Insect Woman"
+        ]
+      },
+      {
+        "name": "Masahiro Shinoda",
+        "importance": "Merged avant-garde style with historical reflection.",
+        "style": "Stylized existentialism.",
+        "key_films": [
+          "Double Suicide"
+        ]
+      }
+    ],
+    "difference_from_postwar_japanese_cinema": "Where post-war Japanese cinema emphasized restraint, moral reflection, and social healing, Japanese New Wave embraced rupture, provocation, and ideological conflict. Earlier cinema mourned Japan’s trauma; Japanese New Wave attacked the systems that produced it."
+  }
+}
